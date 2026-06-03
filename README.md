@@ -79,3 +79,6 @@ Image 1- Reservation Created
 Image 2- overbooking
 <img width="1588" height="973" alt="Overbooking" src="https://github.com/user-attachments/assets/910c0181-f9ba-4875-b5a1-dbd69f6e3d0e" />
 
+Image 3- Cancellation
+<img width="1581" height="973" alt="Cancellation" src="https://github.com/user-attachments/assets/752954a3-bafe-459e-8574-a4bed0268870" />
+
