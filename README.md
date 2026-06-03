@@ -72,7 +72,10 @@ The API was tested using Postman for:
 - Overbooking prevention
 - Reservation cancellation
 - Seat restoration after cancellation
-  
-<img width="1586" height="937" alt="ReservationCreated" src="https://github.com/user-attachments/assets/e7475295-ab47-4403-9295-8f6672ab48c3" />
 
-  
+Image 1- Reservation Created
+<img width="1000" height="800" alt="ReservationCreated" src="https://github.com/user-attachments/assets/e7475295-ab47-4403-9295-8f6672ab48c3" />
+
+Image 2- overbooking
+<img width="1588" height="973" alt="Overbooking" src="https://github.com/user-attachments/assets/910c0181-f9ba-4875-b5a1-dbd69f6e3d0e" />
+
