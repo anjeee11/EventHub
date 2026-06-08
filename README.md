@@ -17,7 +17,7 @@ EventHub is a REST API built with Django and Django REST Framework for managing 
 - Python
 - Django
 - Django REST Framework
-- SQLite
+- Postgres
 - Postman
 
 ## Setup
